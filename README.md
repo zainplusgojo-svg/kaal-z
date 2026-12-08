@@ -1,11 +1,18 @@
-<div align="center">
+# Kaal Z — Multi-Agent AI Platform
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Kaal Z gives you one simple chatbot backed by 1 CEO, one Manager, and 3 Workers (`Worker 1`, `Worker 2`, `Worker 3`), dedicated role-based API routing (plus Ollama), parallel execution, and automated QA verification.
 
-  <h1>Built with AI Studio</h2>
+## Option 1: Open Directly in Browser (Standalone HTML)
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+After extracting the folder, double-click **`kaal-z.html`** (or **`index.html`**, which opens `kaal-z.html` automatically).
+- Works immediately in Chrome, Edge, or Firefox with zero installation or terminal commands.
+- Open the **APIs** tab to configure API keys for CEO, Manager, Worker 1, Worker 2, and Worker 3 (or local Ollama endpoints at `http://127.0.0.1:11434`).
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Option 2: Run Full-Stack Server (SQLite + Server-Side Keys)
 
-</div>
+Requires **Node.js 22+**:
+```bash
+npm install
+npm run dev
+```
+Then open **http://localhost:3000**.

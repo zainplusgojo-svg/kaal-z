@@ -1,0 +1,8 @@
+{
+  "allowUnrestrictedFileAccess": true,
+  "browser": {
+    "launchOptions": {
+      "args": ["--allow-file-access-from-files"]
+    }
+  }
+}
